@@ -4,6 +4,11 @@
 
 Liftoff is an open-source project for understanding how the pieces of computer-use systems might fit together: models that perceive and decide, runtimes that capture screens and execute actions, voice interfaces, desktop clients, and evaluation tools.
 
+## Getting started
+
+For a sequential setup checklist, direct your agent to the [Agent README](agent-readme/README.md). See [ARCHITECTURE.md](ARCHITECTURE.md) for components, interfaces and current status. The [Modal desktop test](gpu-providers/modal/desktop_test.py) is an experimental starting point, not a complete voice runtime.
+
+
 ## Planned building blocks
 
 Liftoff aims to make the local computer's microphone available to a remote computer. Planned building blocks include configurable motor and GPU inference backends, a replaceable planner and coordination layer, desktop capture and action execution with full desktop control as a goal, speech input and audio transport, and local and browser use across clients such as Claude Desktop and Codex. OpenSkydive 9B is one candidate among multiple projects. Repeatable configuration, authentication, and orchestration for environments including Modal should keep credentials out of the repository. Setup and validation should account for model, GPU, driver, CUDA, and OS versions. Audio setup configuration should enable voice commands from the local microphone on the remote machine.
