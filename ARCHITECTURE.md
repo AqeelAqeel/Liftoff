@@ -40,7 +40,7 @@ Record provider, GPU, OS, driver, runtime, model, versions, endpoints, and valid
 
 [README.md](README.md) describes the project and its building blocks. [CONTRIBUTING.md](CONTRIBUTING.md) describes contribution practices. [LICENSE](LICENSE) contains the project license. [gpu-providers/modal/desktop_test.py](gpu-providers/modal/desktop_test.py) is the existing Modal experiment.
 
-Provider setup files and a separate setup-prompts/ area are intended additions. They do not yet constitute a complete installer or an end-to-end implementation.
+[agent-readme/README.md](agent-readme/README.md) provides a sequential checklist for an agent. Provider setup beyond the Modal desktop test and the full end-to-end voice runtime remain to be built and verified.
 
 ## Sequential setup target
 
